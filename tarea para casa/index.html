@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unidad Educativa Nuestra Señora del Socavón 2 | Oruro - Bolivia</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="icon" href="imagenes/images (2).jpg">
+    <script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <style>
+        :root {
+            --rojo-institucional: #b71c1c;
+            --rojo-oscuro: #8b0000;
+            --rojo-claro: #e53935;
+            --azul-acento: #0d47a1;
+            --azul-hover: #1565c0;
+            --blanco-puro: #ffffff;
+            --gris-fondo: #f8f9fa;
+            --transicion-suave: all 0.3s cubic-bezzier(0.4, 0, 0.2, 1);
+        }
+        body {
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+            scroll-behavior: smooth;
+            padding-top: 76px;
+            background-color: var(--blanco-puro);
+        }
+        .navbar-institucional {
+            background-color: var(--blanco-puro);
+            border-bottom: 3px solid var(--rojo-institucional);
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+        }
+        .navbar-brand {
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            color: var(--rojo-institucional) !important;
+            padding: 0.5rem 1rem !important;
+            transition: var(--transicion-suave);
+        }
+        .nav-link {
+            color: #1a1a1a !important;
+            font-weight: 500;
+            border-radius: 6px;
+            padding: 0.5rem 1.4rem !important;
+            transition: var(--transicion-suave);
+        }
+        .nav-link:hover,
+        .nav-link.active {
+            color: var(--rojo-institucional) !important;
+            background-color: rgba(183, 28, 28, 0.06);
+        }
+        .btn-inscripcion-nav{
+            background-color: var(--azul-acento) !important;
+            border: none;
+            color: #fff !important;
+            transition: var(--transicion-suave);
+            box-shadow: 0 4px 12px rgba(13, 71, 161, 0.3);
+        }
+        .btn-inscripcion-nav:hover {
+          background-color: #0b3d8c !important;
+          transform: translateY(-2px);
+          box-shadow: 0 8px 20px rgba(13, 71, 161, 0.45);
+        }
+        .navbar-toggler {
+            border: 2px solid var(--rojo-institucional);
+            border-radius: 8px;
+        }
+        .navbar-toggler-icon {
+            background-image: url();
+        }
+        .carousel-hero {
+            border-radius: 0 0 2rem 2rem;
+            overflow: hidden;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.05);
+        }
+        .carousel-item-hero {
+            min-height: 520px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+        .carousel-caption-hero {
+            position: relative;
+            z-index: 2;
+            color: #1a1a1a;
+            text-align: left;
+            padding: 3rem;
+        }
+        .carousel-caption-hero h1 {
+            color: var(--rojo-institucional);
+            font-weight: 800;
+            line-height: 1.15;
+        }
+        .btn-hero {
+            background-color: var(--azul-acento);
+            color: #fff;
+            font-weight: 700;
+            border-radius: 50px;
+            padding: 0.8rem 2rem;
+            transition: var(--transicion-suave);
+            box-shadow: 0 4px 16px rgba(13, 71, 161, 0.35);
+            border: none;
+        }
+        .btn-hero:hover {
+            background-color: #0b3d8c;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(13, 71, 161, 0.5);
+            color: #fff;
+        }
+        .carousel-control-prev-icon,
+        .carousel-control-next-icon {
+            background-color: var(--rojo-institucional);
+            border-radius: 50%;
+            padding: 1.5rem;
+        }
+        .carousel-indicators button {
+            background-color: var(--rojo-institucional) !important;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+        }
+        .card-pilar,
+        .card-nivel,
+        .card-galeria {
+            border: none;
+            border-radius: 20px;
+            background: var(--blanco-puro);
+            box-shadow: 0 6px 24px rgba(0, 0, 0, 0.05);
+            transition: var(--transicion-suave);
+        }
+        .card-pilar:hover,
+        .card-nivel:hover,
+        .card-galeria:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+        .icon-circle-red {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--rojo-institucional), var(--rojo-claro));
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 1rem;
+            box-shadow: 0 6px 18px rgba(183, 28, 28, 0.35);
+        }
+        .icon-circle-blue {
+            width: 65px;
+            height: 65px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--azul-acento), #1976d2);
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            margin: 0 auto 1rem;
+            box-shadow: 0 6px 18px rgba(13, 71, 161, 0.35);
+        }
+        .galeria-img {
+            border-radius: 16px;
+            object-fit: cover;
+            height: 220px;
+            width: 100%;
+            transition: transform 0.4s ease, box-shadow 0.3s;
+            cursor: pointer;
+            box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+        }
+        .galeria-img:hover {
+            transform: scale(1.03);
+            box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+        }
+        .timeline {
+            position: relative;
+            padding-left: 2.8rem;
+            border-left: 3px dashed var(--rojo-claro);
+            list-style: none;
+        }
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -2.65rem;
+            top: 4px;
+            width: 22px;
+            height: 22px;
+            background: var(--azul-acento);
+            border-radius: 50%;
+            border: 3px solid #fff;
+            box-shadow: 0 0 0 4px var(--azul-acento);
+        }
+        .step-number {
+            display: inline-block;
+            background: var(--rojo-institucional);
+            color: #fff;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            font-weight: 700;
+        }
+        .list-group-item-descarga {
+            border: none;
+            border-left: 4px solid transparent;
+            border-radius: 12px;
+            margin-bottom: 0.6rem;
+            background: #fff;
+            transition: var(--transicion-suave);
+        }
+        .list-group-item-descarga:hover {
+            border-left: 4px solid var(--rojo-institucional);
+            background-color: #fef5f5;
+            transform: translateX(6px);
+        }
+        .btn-intranet {
+            background-color: var(--azul-acento);
+            border: none;
+            color: #fff;
+            font-weight: 700;
+            border-radius: 50px;
+            padding: 0.7rem 2rem;
+            transition: var(--transicion-suave);
+        }
+        .btn-intranet:hover {
+            background-color: #0b3d8c;
+            color: #fff;
+        }
+        .modal-header-custom {
+            background: linear-gradient(135deg, var(--rojo-institucional), var(--rojo-claro));
+            color: #fff;
+            border-radius: 1rem 1rem 0 0;
+        }
+        .chart-container{
+            position: relative;
+            height: 350px;
+            width: 100%;
+        }
+        .footer-institucional {
+            background-color: #0a1929;
+            border-top: 5px solid var(--rojo-institucional);
+            color: #ddd;
+        }
+        .social-icon {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 42px;
+            height: 42px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            margin-right: 0.4rem;
+            transition: var(--transicion-suave);
+        }
+        .social-icon:hover {
+            background: var(--rojo-institucional);
+            transform: translateY(-3px);
+        }
+        @media (max-width: 768px){
+            .carousel-caption-hero {
+                padding: 1.5rem;
+                text-align: center;
+            }
+            .carousel-item-hero {
+                min-height: 400px;
+            }
+            .timeline {
+                padding-left: 1.8rem;
+            }
+            .chart-container {
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-institucional sticky-top py-2">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <span class="d-inline-block me-2 rounded-circle bg-danger bg-opacity-10 p-2 "><i class="bi bi-shield-fill text-danger fs-4"></i></span>
+                <span><strong>N.S. del Socavón 2</strong><small class="d-block text-muted" style="font-size:0.65rem;">ORURO - BOLIVIA</small></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarPrincipal">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarPrincipal">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center g-1">
+                    <li class="nav-item"><a class="nav-link active" href="#">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#niveles">Niveles</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#carreras">Carreras</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#galeria">Galeria</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#admisiones">Admisiones</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#comunidad">Comunidad</a></li>
+                    <li class="nav-item ms-lg-2"><a href="#admisiones" class="btn btn-inscripcion-nav"><i class="bi bi-pencil-square me-1"></i> Inscripciones 2026</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div id="heroCarousel" class="carousel slide carousel-hero mb-5" data-bs-ride="carousel" data-bs-interval="4500">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide="0" class="active" aria-current="true"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide="2"></button>
+        </div>
+        <div class="carousel-inner rounded-4 shadow-sm">
+            <div class="carousel-item active carousel-item-hero" style="background-image: url(imagenes/images\ \(3\).jpg);">
+                <div class="carousel-caption-hero d-flex align-items-center h-100">
+                    <div class="row w-100 align-items-center">
+                        <div class="col-lg-7">
+                            <h1 class="display-4 fw-bold">"MENTE SANA, FUERTE CIRAZÓN. ¡ADELANTE SOCAVÓN!"</h1>
+                            <p>Formato bachilleres técnico-humanisticos en <strong>Sistemas Informáticos, Gastronomia y Turismo</strong>.</p>
+                            <a href="#admisiones" class="btn btn-hero btn-lg mt-3"><i class="bi bi-arrow-right-circle me-2"></i> Iniciar Proceso de Admisión</a>
+                        </div>
+                        <div class="col-lg-5 d-none d-lg-block text-center">
+                            <i class="bi bi-people-fill text-danger" style="font-size:8rem;opacity:0.6;"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item carousel-item-hero" style="background-image: url(imagenes/images\ \(1\).jpg);">
+                <div class="carousel-caption-hero d-flex align-items-center h-100">
+                    <div class="row w-100 align-items-center">
+                        <div class="col-lg-7">
+                            <h1 class="display-5 fw-bold">Bachillerato <span style="color:var(--azul-acento);">Técnico Humanístico</span></h1>
+                            <p class="lead mt-3">Tres carreras técnicas a nivel medio. Egreso con doble titulacion avalada por el Ministerio de Educacion.</p>
+                        </div>
+                        <div class="col-lg-5 d-none d-lg-block text-center">
+                            <i class="bi bi-laptop text-primary" style="font-size:8rem;opacity:0.6;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item carousel-item-hero" style="background-image: url(imagenes/images.jpg);">
+                <div class="carousel-caption-hero d-flex align-items-center h-100">
+                    <div class="row w-100 align-items-center">
+                        <div class="col-lg-7">
+                            <h1 class="display-5 fw-bold">Educacion con <span style="color:var(--rojo-institucional);">Valores</span></h1>
+                            <p>Mas de 70 años formando lideres en Oruro. Fundada en 1953 por la orden Siervos de Maria.</p>
+                            <div class="mt-3"><i class="bi bi-geo-alt-fill text-danger"></i> Final Adolfo Mier y Bautista, Oruro</div>
+                        </div>
+                        <div class="col-lg-5 d-none d-lg-block text-center">
+                            <i class="bi bi-building text-danger" style="font-size:8rem;opacity:0.6;"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+        </button>
+         <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+        </button>
+    </div>
+    <section class="py-5" id="nosotros">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-danger bg-opacity-10 text-danger px-3 py-2 rounded-pill">Nuestra Esencia</span>
+                <h2 class="fw-bold display-6 mt-2">Pilares que nos Definen</h2>
+                <p class="text-muted mx-auto" style="max-width:650px;">Desde 1953, formando integralmente a la juventud orureña con excelencia académica y compromiso social.</p>
+            </div>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <div class="col">
+                    <div class="card card-pilar h-100 text-center p-4">
+                        <div class="icon-circle-red"><i class="bi bi-laptop"></i></div>
+                        <h5 class="fw-bold">Bachillerato Técnico Humanístico</h5>
+                        <p>Integramos formacion humanistica y técnica. Nuestros estudiantes egresan con doble titulación: bachiller académico y<strong>Técnico Medio</strong> en una de nuestras tres especialidades.</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-pilar h-100 text-center p-4">
+                        <div class="icon-circle-blue"><i class="bi bi-tools"></i></div>
+                        <h5 class="fw-bold">Tres carreras Ténicas</h5>
+                        <p>
+                            <span class="badge bg-danger me-1 mb-1">Sistemas Informáticos</span>
+                            <span class="badge bg-danger me-1 mb-1">Gastronomía</span>
+                            <span class="badge bg-danger mb-1">Turismo y Hotelería</span>
+                            <br>
+                            Formación práctica con talleres equipados y pasantías empresariales.          
+                        </p> 
+                    </div>
+                </div>
+                <div class="col">
+                    <div class="card card-pilar h-100 text-center p-4">
+                        <div class="icon-circle-red"><i class="bi bi-heart-pulse"></i></div>
+                        <h5 class="fw-bold">Mente Sana, Fuerte Corazón</h5>
+                        <p>Nuestro lema guía cada acción. Cultivamos resiliencia, pensamiento crítico y empatía. Educación en valores con disciplina y afecto.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 bg-light">
+        <div class="container">
+                div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="badge bg-danger bg-opacity-10 text-danger px-3 py-2 rounded-pill">Nuestra Historia</span>
+                    <h2 class="fw-bold display-6 mt-2 mb-3">Más de 70 años educando en Oruro</h2>
+                    <p>Fundada en <strong>1953</strong> por la Orden <strong>"Siervos de María"</strong>, nuestra institucion nació como escuela para niños mineros y de escasos recursos.</p>
+                    <p>Hoy, somos una <strong>Unidad Educativa Fiscal</strong> (RUE: 81230080) que imparte educación secundaria con bachillerato Técnico Humanístico (BTH), con <strong>459 estudiantes</strong> matriculados, comprometidos con la formación de líderes integros Oruro y Bolivia</p>
+                    <div class="mt-3">
+                        <span class="badge bg-primary me-2">Oruro, Bolivia</span>
+                        <span class="badge bg-danger me-2">Fiscal</span>
+                        <span class="badge bg-success">1953</span>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card card-pilar p-4">
+                        <h5 class="fw-bold mb-3"><i class="bi bi-info-circle-fill text-danger me-2"></i> Datos Institucionales</h5>
+                        <ul class="list-unstyled mb-0">
+                            <li class="mb-2"><strong>Nombre:</strong> Unidad Educativa Nuestra Señora del Socavón 2</li>
+                            <li class="mb-2"><strong>Codigo RUE:</strong> 81230080</li>
+                            <li class="mb-2"><strong>Estudiantes:</strong> 459</li>
+                            <li class="mb-2"><strong>Dirección:</strong> Calle Baptista esq. Adolfo Mier, Oruro</li>
+                            <li class="mb-2"><strong>Teléfono:</strong> 5254439</li>
+                            <li class="mb-2"><strong>WhatsApp:</strong>74141903</li>
+                            <li><strong>Tipo:</strong> Fiscal - Bachillerato Técnico Humanístico</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5" id="niveles">
+        <div class="container text-center">
+            <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill">Oferta Educativa</span>
+            <h2 class="fw-bold display-6 mt-2 mb-4">Niveles de Formación</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card card-nivel h-100 p-4">
+                        <i class="bi bi-sun-fill text-warning fs-1 mb-2"></i>
+                        <h5 class="fw-bold">Nivel Inicial</h5>
+                        <p>Ambiente lúdico y seguro. Estimulación temprana y socialización guiada por educadoras especializadas.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-nivel h-100 p-4">
+                        <i class="bi bi-book-fill text-primary fs-1 mb-2"></i>
+                        <h5 class="fw-bold">Nivel Primaria</h5>
+                        <p>Base académica sólida con énfasis en lectoescritura, razonamiento lógico y formación en valores.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-nivel h-100 p-4" style="border-bottom:4px solid var(--rojo-institucional);">
+                        <i class="bi bi-mortarboard-fill text-danger fs-1 mb-2"></i>
+                        <h5 class="fw-bold">Nivel Secundaria (BTH)</h5>
+                        <p>Bachillerato Técnico Humanístico con especialización en tres carreras técnicas a nivel medio.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 bg-light" id="carreras">
+        <div class="container text-center">
+            <span class="badge bg-danger bg-opacity-10 text-danger px-3 py-2 rounded-pill">Formación Técnica</span>
+            <h2 class="fw-bold display-6 mt-2 mb-4">Nuestras Carreras Técnicas</h2>
+            <p class="text-muted mx-auto mb-5" style="max-width:600px;">Tres especialidades del Bachillerato Técnico Humanístico, avaladas por el ministerio de Educación. Egresas con título de <strong>Técnico Medio</strong>.</p>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card card-pilar h-100 p-4">
+                        <div class="icon-circle-blue"><i class="bi bi-cpu"></i></div>
+                        <h4 class="fw-bold">Sistemas Informáticos</h4>
+                        <p>Información en hardware, software, redes, programación y bases de datos. Desarrollo de competencias tecnológicas.</p>
+                        <button class="btn btn-outline-danger mt-auto" data-bs-toggle="modal" data-bs-target="#modalSistemas"><i class="bi bi-info-circle me-1"></i>Ver Detalles</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-pilar h-100 p-4">
+                        <div class="icon-circle-red"><i class="bi bi-egg-fried"></i></div>
+                        <h4 class="fw-bold">Gastronomía</h4>
+                        <p>Técnicas culinarias, nutrición, inocuidad alimentaria y cocina boliviana. Formación para el sector gastronómico.</p>
+                        <button class="btn btn-outline-danger mt-auto" data-bs-toggle="modal" data-bs-target="#modalGastronomia"><i class="bi bi-info-circle me-1"></i>Ver Detalles</button>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-pilar h-100 p-4">
+                        <div class="icon-circle-blue"><i class="bi bi-globe-americas"></i></div>
+                        <h4 class="fw-bold">Turismo y Hotelería</h4>
+                        <p>Patrimonio turístico, hotelería, guiado y atención al cliente. Enfoque en el desarrollo turístico local.</p>
+                        <button class="btn btn-outline-danger mt-auto" data-bs-toggle="modal" data-bs-target="#modalTurismo"><i class="bi bi-info-circle me-1"></i>Ver Detalles</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="modal fade" id="modalSistemas" tabindex="-1" aria-labelledby="modalSistemasLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4 overflow-hidden">
+                <div class="modal-header modal-header-blue py-3 px-4">
+                    <h5 class="modal-title fw-bold" id="modalSistemasLabel"><i class="bi bi-cpu-fill me-2"></i> Sistemas Informáticos - Técnico Medio</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <h6 class="fw-bold text-primary">Perfil de Egreso</h6>
+                    <p>El Técnico Medio en Sistemas Informáticos esta capacitado para desempeñarse en cualquier tipo de empresa u organixación, realizando tareas de soporte técnico, administración de redes, desarrollo de software y gestión de bases de datos.</p>
+                    <h6 class="fw-bold text-primary">Módulos de Formación</h6>
+                    <div class="row g-2 mb-3">
+                        <div class="col-6"><span class="badge bg-primary">Hardware y Software</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Redes y Conectividad</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Programación</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Bases de Datos</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Sistemas Operativos</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Ofimática Avanzada</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Diseño Web</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Seguridad Informática</span></div>
+                    </div>
+                    <h6 class="fw-bold text-primary">Campo Laboral</h6>
+                    <p>Soporte técnico, administración de redes, aplicaciones, mantenimiento de sistemas informáticos, emprendimiento tecnológico.</p>
+                    <p class="small text-muted mb-0"><i class="bi bi-check-circle-fill text-success me-1"></i> Plan de estudios avalado por el Ministerio de Educación de Bolivia (RM 1040/2022).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modalGastronomia" tabindex="-1" aria-labelledby="modalSistemasLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4 overflow-hidden">
+                <div class="modal-header modal-header-blue py-3 px-4">
+                    <h5 class="modal-title fw-bold" id="modalGastronomiaLabel"><i class="bi bi-egg-fill me-2"></i> Gastronomía - Técnico Medio</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <h6 class="fw-bold text-danger">Perfil de Egreso</h6>
+                    <p>El Técnico Medio en Gastronomía aplica técnicas culinarias y procedimientos básicos en procesos de producción alimenticia, manipulando adecuadamente utensilios, herramientas y aplicando normas de higiene y seguridad alimentaria.</p>
+                    <h6 class="fw-bold text-danger">Módulos de Formación</h6>
+                    <div class="row g-2 mb-3">
+                        <div class="col-6"><span class="badge bg-danger">Técnicas Culinarias I y II</span></div>
+                        <div class="col-6"><span class="badge bg-danger">Historia de la Gastronomía</span></div>
+                        <div class="col-6"><span class="badge bg-danger">Nutrición y Dietética</span></div>
+                        <div class="col-6"><span class="badge bg-danger">Panadería y Pasteleia</span></div>
+                        <div class="col-6"><span class="badge bg-danger">Gastronomía Boliviana</span></div>
+                        <div class="col-6"><span class="badge bg-danger">Inocuidad Alimentaria</span></div>
+                        <div class="col-6"><span class="badge bg-danger">Cocina Internacional</span></div>
+                        <div class="col-6"><span class="badge bg-danger">Emprendimiento Gastronómico</span></div>
+                    </div>
+                    <h6 class="fw-bold text-danger">Campo Laboral</h6>
+                    <p>Restaurantes, hoteles, servicios de catering, emprendimientos gastronómicos, industria alimenticia, pastelerías, panaderías.</p>
+                    <p class="small text-muted mb-0"><i class="bi bi-check-circle-fill text-success me-1"></i> Plan de estudios avalado por el Ministerio de Educación de Bolivia (RM 1040/2022).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="modal fade" id="modalTurismo" tabindex="-1" aria-labelledby="modalTurismoLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content border-0 rounded-4 overflow-hidden">
+                <div class="modal-header modal-header-blue py-3 px-4">
+                    <h5 class="modal-title fw-bold" id="modalTurismoLabel"><i class="bi bi-globe2 me-2"></i> Turismo y Hotelería - Técnico Medio</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <h6 class="fw-bold text-primary">Perfil de Egreso</h6>
+                    <p>El Técnico Medio en Turismo y Hoteleria esta formado con valores sociocomunitarios, enfoque tecnológico y productivo. Conoce el patrimonio turístico boliviano, aplica técnicas de guiado, administración hotelera y atención al cliente.</p>
+                    <h6 class="fw-bold text-primary">Módulos de Formación</h6>
+                    <div class="row g-2 mb-3">
+                        <div class="col-6"><span class="badge bg-primary">Patrimonio Nacional y Cultural</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Geografía Turística</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Tecnicas de Guiado</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Administración Hotelera</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Atención al Cliente</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Inglés Técnico Turístico</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Turismo Sostenible</span></div>
+                        <div class="col-6"><span class="badge bg-primary">Emprendimiento Turístico</span></div>
+                    </div>
+                    <h6 class="fw-bold text-primary">Campo Laboral</h6>
+                    <p>Agencias de viajes, hoteles, guía turístico, operadores turísticos, emprendimientos de turismo comunitario, administración de servicios turísticos.</p>
+                    <p class="small text-muted mb-0"><i class="bi bi-check-circle-fill text-success me-1"></i> Plan de estudios avalado por el Ministerio de Educación de Bolivia (RM 1040/2022).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <section class="py-5" id="estadisticas">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill">Datos y Estadísticas</span>
+                <h2 class="fw-bold display-6 mt-2">Educación Técnica en Bolivia</h2>
+                <p>Indicadores del bachillerato Técnico Humanístico (BTH) en el sistema educativo.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-6">
+                    <div class="card card-pilar p-4">
+                        <h5>Matrícula en Educación Regular por Departamento (2024)</h5>
+                        <div class="chart-container">
+                            <canvas id="chartMatricula"></canvas>
+                        </div>
+                        <p class="small text-muted text-center mt-2">Fuente: Ministerio de Educación - SIE (2024). Datos preliminares.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card card-pilar p-4 ">
+                        <h5>Avamce del BTH en Bolivia (2020-2025)</h5>
+                        <div class="chart-container">
+                                <canvas id="chartBTH"></canvas>
+                        </div>
+                        <p class="small text-muted text-center mt-2">Meta: 22.17% de bachilleres con título de Técnico Medio para 2025.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card card-pilar p-4">
+                        <h5>Distribución Estimada de Carreras BTH (Nacional)</h5>
+                        <div class="chart-container" style="height:300px;">
+                            <canvas id="chartCarreras"></canvas>
+                        </div>
+                        <p class="small text-muted text-center mt-2"> El BTH cuenta con 38 carreras agrupadas en 8 áreas productivas.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="card card-pilar p-4">
+                        <h5 class="fw-bold text-center mb-3">Matrícula en Oruro por nivel (2024)</h5>
+                        <div class="chart-container" style="height:300px;">
+                            <canvas id="chartOruro"></canvas>
+                        </div>
+                        <p class="small text-muted text-center mt-2"> Oruro: 144,285 estudiantes en ecucación regular.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5 bg-light" id="galeria">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-danger bg-opacity-10 text-danger px-3 py-2 rounded-pill">Vida Estudiantil</span>
+                <h2 class="fw-bold display-6 mt-2">Galería de Imágenes</h2>
+            </div>
+            <div>
+                <div class="col-md-4 col-6"><img src="" class="galeria-img" alt="Estudiantes"></div>
+                <div class="col-md-4 col-6"><img src="" class="galeria-img" alt="Laboratorio"></div>
+                <div class="col-md-4 col-6"><img src="" class="galeria-img" alt="Aula"></div>
+                <div class="col-md-4 col-6"><img src="" class="galeria-img" alt="Gastronomia"></div>
+                <div class="col-md-4 col-6"><img src="" class="galeria-img" alt="Turismo"></div>
+                <div class="col-md-4 col-6"><img src="" class="galeria-img" alt="Evento"></div>
+            </div>
+        </div>
+    </section>
+    <section class="py-5" id="admisiones">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-danger bg-opacity-10 text-danger px-3 py-2 rounded-pill">Admisiones 2026</span>
+                <h2 class="fw-bold display-6 mt-2">Tu Futuro Comienza Aquí</h2>
+            </div>
+            <div class="row g-5">
+                <h4 class="fw-bold mb-4"><i class="bi bi-list-ol me-2"></i> Pasos de Inscripción</h4>
+                <ul class="timeline">
+                        <li class="timeline-item mb-4"><h5><span class="step-number">1</span> Solicitud de Información</h5><p class="text-muted ms-4 ">Completa el formulario o visitanos en nuestra sede. Recibiras el brochure digital y requisitos</p></li>
+                    <li class="timeline-item mb-4"><h5><span class="step-number">2</span> Entrevista Familiar</h5><p class="text-muted ms-4 ">Agendamos una reunión con padres y estudiantes para compartir nuestro proyecto educativo.</p></li>
+                    <li class="timeline-item mb-4"><h5><span class="step-number">3</span> Documentación</h5><p class="text-muted ms-4 ">Entrega de formulario de inscripción, certificado de nacimiento, libreta y cédula de identidad.</p></li>
+                    <li class="timeline-item mb-4"><h5><span class="step-number">4</span> Conmfirmación de Matrícula</h5><p class="text-muted ms-4 ">¡Bienvenido a la familia Socavón! Revisada la documentación, se confirma el cupo.</p></li>
+                </ul>
+            </div>
+            <div class="col-lg-6">
+                <div class="card form-card p-4 bg-light">
+                    <h5 class="fw-bold text-center"><i class="bi bi-send-fill me-2"></i> Solicita Información</h5>
+                    <form novalidate>
+                        <div class="form-floating mb-3"><input type="text" class="form-control" id="nombre" placeholder="Nombre" required><label for="">Nombre del Padre/Tutor</label></div>
+                            <div class="form-floating mb-3"><input type="email" class="form-control" id="correo" placeholder="Correo" required><label for="">Correo Electrónico</label></div>
+                            <div class="form-floating mb-3"><input type="tel" class="form-control" id="tel" placeholder="Telefono" required><label for="">Teléfono</label></div>
+                            <div class="form-floating mb-3">
+                            <select class="form-select" id="nivel" required>
+                                <option value="" disabled selected></option>
+                                <option>Inicial</option>
+                                <option>Primaria</option>
+                                <option>Secundaria (BTH)</option>
+                            </select>
+                            <label>Nivel de Interés</label>
+                        </div>
+                        <button type="submit" class="btn btn-intranet w-100"><i class="bi bi-whatsapp me-1"></i> Enviar Solicitud</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+     <section class="py-5 bg-light" id="comunidad">
+        <div class="container text-center">
+            <span class="badge bg-danger bg-opacity-10 text-danger px-3 py-2 rounded-pill">Comunidad</span>
+            <h2 class="fw-bold display-6 mt-2 mb-4">Recursos y Descargas</h2>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-6">
+                    <div class="list-group shadow-sm rounded-3">
+                        <a href="#" class="list-group-item list-group-item-descarga p-3" onclick="alert('Calendario Escolar 2026')"><i class="bi bi-calendar3 text-danger fs-4 me-2"></i>Calendario Escolar 2026</a>
+                        <a href="#" class="list-group-item list-group-item-descarga p-3" onclick="alert('Lista de Útiles por Nivel')"><i class="bi bi-list-check text-danger fs-4 me-2"></i> Lista de Útiles</a>
+                        <a href="#" class="list-group-item list-group-item-descarga p-3" onclick="alert('Reglamento Interno')"><i class="bi bi-file-earmark-text text-danger fs-4 me-2"></i> Reglamento Interno</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 d-flex align-items-center">
+                    <div class="bg-white p-4 rounded-4 shadow-sm w-100 text-center">
+                        <i class="bi bi-shield-lock-fill text-danger fs-1"></i>
+                        <h5 class="fw-bold">Plataforma de Notas</h5>
+                        <a href="#" class="btn btn-intranet mt-2" onclick="alert('Intranet Socavón 2')">Ingresar a Intranet</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer-institucional pt-5 pb-3" id="contacto">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <h5 class="fw-bold">U.E. Nuestra Señora del Socavon 2</h5>
+                    <p><em>"Mente sana, fuerte corazon. ¡Adelante  Socavón!</em></p>
+                    <p class="small">Fundada en 1953 - Orden Siervos de María <br>RUE: 81230080 - 459 estudintes</p>
+                    <div>
+                        <a href="#" class="social-icon"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-icon"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <h6 class="bi bi-clock"> Horarios</h6>
+                    <p class="small">Lunes a Viernes: Doble Turno (BTH)<br>Sábados: Mañana (atención a padres)</p>
+                    <h6><i bi bi-geo-alt></i> Dirección</h6>
+                    <p class="small">Final Calle Adolfo Mier y Bautista<br>Oruro, Bolivia</p>
+                </div>
+                <div class="col-lg-4">
+                    <h6><i class="bi bi-telephone"></i> Contacto</h6>
+                    <p class="small">
+                        <i class="bi bi-whatsapp text-success"></i><strong>WhatsApp</strong> <a href="https://wa.me/59174141903" target="_blank" class="text-light"> 74141903</a><br>
+                        <i class="bi bi-telephone"></i><strong>Fijo:</strong>5254439<br>
+                        <i class="bi bi-envelope"></i> admisiones@socavon2.edu.bo
+                    </p>
+                </div>
+            </div>
+            <hr class="border-secondary opacity-25 mt-4">
+            <div class="d-flex justify-content-between small text-secondary">
+                <span>@ 2026 U.E. Nuestra Señora del Socavón 2. Todos los derechos reservados.</span>
+                <a href="#" class="text-light">Aviso de Privacidad</a>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        (function(){
+            const form = document.querySelector('.form-card form');
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    if (!form.checkValidity()) {
+                        e.preventDefault();
+                        e.stopPropagation();
+                    } else {
+                        e.preventDefault();
+                        alert('Solisitud enviada con éxito. Nos comunicaremos en 48 horas.');
+                        form.reset();
+                        form.classListl.remove('was-validated');
+                    }
+                    form.classList.add('was-validated');
+                });
+            }
+        })();
+        document.addEventListener('DOMContentLoaded', function() {
+            new chart(document.getElementById('chartMatricula'), {
+                type: 'bar',
+                data: {
+                    labels: ['CHQ', 'LPZ', 'CBB', 'ORU', 'POT', 'TAR', 'SCZ', 'BEN', 'PAN'],
+                    datasets: [{
+                        label: 'Matrícula Total 2024',
+                        data: [144800, 731528, 544729, 144285, 218459, 136161, 832791, 155580, 37445],
+                        backgroundColor: [
+                            '#8b0000', '#0d47a1', '#1565c0', '#b71c1c', '#8b0000', '#0d47a1', '#1565c0', '#b71c1c', '#8b0000'
+                        ],
+                        borderRadius: 8,
+                    }]
+                },
+                Options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { display: false }},
+                    scales: { y: { beginAtZero: true, ticks: { callback: v => v >= 1000 ?
+                        (v / 1000).toFixed(0) + 'K' : v } } }
+                }
+            });
+            new chart(document.getElementById('chatrBTH'), {
+                type: 'line',
+                data: {
+                    labels: ['2020', '2021', '2022', '2023', '2024', '2025 (Meta)'],
+                    datasets: [{
+                        label: '% Bachilleres con Tìtulo Tècnico Medio',
+                        data: [14.4, 15.2, 16.8, 18.1, 20.53, 22.17,],
+                        borderColor: '#b71c1c',
+                        backgroundColor: 'rgba(183,28,28,0.1)',
+                        fill: true,
+                        tension: 0.4,
+                        borderWidth: 3,
+                        pointBackgroundColor: '#b71c1c',
+                    }, {
+                        label: '% U.E. implementando BTH',
+                        data: [30.66, 33.5, 36.2, 39.8, 42.44, 46.33],
+                        borderColor: '#0d47a1', 
+                        backgroundColor: 'rgba(13,71,161,0.1)',
+                        fill: true,
+                        tension: 0.4,
+                        borderWidth: 3,
+                        pointBackgroundColor: '#0d47a1',
+                    }]
+                },
+                Options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { position: 'bottom'} },
+                    scales: { y: { min: 10, max: 50, ticks: { callback: v => v + '%' } } }
+                }
+            });
+            new Chart(document.getElementById('chartCarreras'), {
+                type: 'doughnut',
+                data: {
+                    labels: ['Sistemas Informàticos', 'Gastronomìa', 'Turismo y Hoteleria','Otras carreras BTH'
+                    ],
+                    datasets: [{
+                        data: [18,15,12,55],
+                        backgroundColor: ['#0d47a1', '#b71c1c', '#1565c0', '#e0e0e0'],
+                        borderWidth: 2,
+                        borderColor: '#fff',
+                    }]
+                },
+                Options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { legend: { position: 'bottom' } }
+                }
+            });
+            new Chart(document.getElementById('chartOruro'), {
+                type: 'pie',
+                data: {
+                    labels: ['Inicial', 'Primaria', 'Secundaria'],
+                    datasets: [{
+                        data: [17563,64181,62541],
+                        backgroundColor: ['#e53935', '#b71c1c', '#0d47a1'],
+                        borderWidth: 3,
+                        borderColor: '#fff',
+                    }]
+                },
+                Options: {
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    plugins: { 
+                        legend: { position: 'bottom' },
+                        title: {
+                            display: true,
+                            text: 'Total: 144.285 estudiantes en Oruro',
+                            font: { size: 13}
+                        } 
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
